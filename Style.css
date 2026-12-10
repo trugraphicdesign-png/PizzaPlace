@@ -1,0 +1,477 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green: #626D30;
+    --cream: #F8F5DC;
+    --orange: #C87945;
+    --Charcoal: #4A4A4A;
+}
+
+html {
+    scroll-padding-top: 110px;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--green);
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+}
+
+
+.header {
+    width: 100%;
+    padding: 18px 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--cream);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--green);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--cream);
+    text-decoration: none;
+    letter-spacing: -2px;
+    transition: color 0.3s ease;
+}
+
+.logo:hover {
+    color: #E35336;
+}
+
+.navigation {
+    display: flex;
+    gap: 35px;
+}
+
+.navigation a {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--cream);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: #E35336;
+}
+
+
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 65px;
+    padding: 65px 5% 75px;
+    align-items: center;
+}
+
+.hero-left {
+    width: 100%;
+}
+
+.established {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.est-line {
+    height: 1px;
+    width: 110px;
+    background-color: var(--cream);
+    opacity: 0.6;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 5vw, 76px);
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.Food-categories {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.hero-right {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 110px;
+    align-items: center;
+    gap: 25px;
+}
+
+.hero-right img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border: 1px solid var(--cream);
+}
+
+.location {
+    align-self: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.location-line {
+    height: 210px;
+    width: 1px;
+    background-color: var(--cream);
+    opacity: 0.6;
+    margin: 15px auto 0;
+}
+
+
+
+.story {
+    display: grid;
+    grid-template-columns: 1.5fr 0.9fr 0.9fr;
+    gap: 45px;
+    padding: 30px 5% 80px;
+    align-items: center;
+}
+
+.story h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.story-text p,
+.story-secondary p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.story-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border: 1px solid var(--cream);
+}
+
+.story-secondary {
+    border-left: 1px solid var(--cream);
+    padding-left: 35px;
+}
+
+.story-secondary h2 {
+    font-size: 23px;
+}
+
+
+.menu-section {
+    background-color: var(--cream);
+    color: var(--Charcoal);
+    min-height: 100vh;
+    padding: 100px 5%;
+    text-align: left;
+}
+
+.menu-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(50px, 9vw, 100px);
+    font-weight: 400;
+    letter-spacing: 3px;
+    color: var(--orange);
+}
+
+.menu-line {
+    margin-top: 35px;
+    width: 100%;
+    height: 1px;
+    background-color: var(--orange);
+}
+
+.menu-category {
+    margin-top: 65px;
+}
+
+.menu-category h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: var(--Charcoal);
+    margin-bottom: 35px;
+}
+
+.category-note {
+    font-size: 14px;
+    font-style: italic;
+    color: var(--Charcoal);
+    margin-top: -20px;
+    margin-bottom: 30px;
+}
+
+
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 65px;
+    row-gap: 0;
+}
+
+.menu-item {
+    border-bottom:1px solid var(--orange);
+    padding: 25px 0 22px;
+    min-width: 0;
+}
+
+.item-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px 15px;
+}
+
+.item-heading h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 2.5vw, 32px);
+    font-weight: 400;
+    letter-spacing: 1px;
+    color: var(--Charcoal);
+    margin: 0;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.item-heading span {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 700;
+    font-style: italic;
+    color: #252525;
+    white-space: nowrap;
+    margin-left: auto;
+}
+
+.menu-item p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--Charcoal);
+    margin: 12px 0 0;
+    letter-spacing: 0.1px;
+    max-width: 90%;
+}
+
+
+
+.build-your-own {
+    max-width: 650px;
+    margin: 45px auto 0;
+    text-align: center;
+}
+
+.build-your-own h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 400;
+    color: var(--orange);
+    margin-bottom: 12px;
+}
+
+.build-your-own p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--Charcoal);
+    margin: 18px 0;
+}
+
+.build-your-own .build-intro {
+    margin-bottom: 25px;
+}
+
+.build-your-own strong {
+    font-weight: 600;
+}
+
+
+
+.menu-footnote {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.5;
+    color: var(--orange);
+    text-align: center;
+    margin-top: 25px;
+}
+
+
+
+.drink-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 65px;
+    margin-top: 45px;
+}
+
+.drink-detail {
+    border-bottom: 1px solid var(--orange);
+    padding: 20px 0 30px;
+    text-align: center;
+}
+
+.drink-detail h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 2.5vw, 32px);
+    font-weight: 400;
+    color: var(--Charcoal);
+    margin-bottom: 25px;
+}
+
+.drink-detail p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--Charcoal);
+    margin: 18px 0;
+}
+
+.drink-detail strong {
+    font-weight: 600;
+    font-style: normal;
+}
+
+.drink-detail .soft-drinks {
+    color: var(--orange);
+}
+
+
+
+.Footer {
+    width: 100%;
+    padding: 80px 5% 35px;
+    background-color: var(--green);
+    color: var(--cream);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+
+.footer-brand h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(60px, 7vw, 100px);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+}
+
+.footer-brand p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+
+
+.footer-visit,
+.footer-hours {
+    padding-top: 12px;
+}
+
+.footer-visit h3,
+.footer-hours h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+.footer-visit p,
+.footer-hours p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.footer-visit a {
+    color: var(--cream);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-visit a:hover {
+    color: var(--orange);
+}
+
+
+.footer-t {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+.footer-t a {
+    color: var(--cream);
+    font-size: 50px;
+    font-weight: 400;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-t a:hover {
+    
+    color: var(--orange);
+}
+
+
+
+.footer-line {
+    width: 100%;
+    height: 1px;
+    background-color: var(--cream);
+    opacity: 0.7;
+}
+
+.footer-bottom {
+    padding-top: 30px;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    font-style: italic;
+}
+
+
